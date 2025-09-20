@@ -1,0 +1,91 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    color: #413f3f;
+    line-height: 2;
+    background: rgb(236, 227, 215);
+    
+}
+header{
+    background-color: rgb(27, 114, 114);
+    padding: 10px 0;
+    text-align: center;
+    color: #fff;
+
+    
+}
+header h1{
+    margin-bottom: 5px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    
+}
+nav ul li{
+    margin: 0 15px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #eee;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    color: rgb(4, 73, 50);
+}
+section{
+    padding: 30px 20px;
+    max-width: 700px;
+    margin: auto;
+}
+h2{
+    margin-bottom: 20px;
+    color: rgb(155, 94, 15);
+    text-align: center;
+
+}
+ .about, .skills, .education, .contact{
+    background-color: #fff;
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgb(0, 0, 0.1);
+ }
+
+.skills ul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+}
+.skills ul li{
+    background-color: rgb(210, 210, 235);
+    color: #059097;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 10px;
+}
+ span{
+    color: #0e90db;
+ }
+ .contact p a{
+    color:#413f3f;
+    text-decoration: none;
+ }
+ .contact p a:hover{
+    color: #059097;
+    
+ }
+
+  
+   
+ 
+ footer{
+    background-color: black;
+    text-align: center;
+ }
